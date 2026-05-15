@@ -74,7 +74,7 @@
       </div>
       <div class="hero-btns">
         <a href="#contact" class="btn-primary"><i class="fas fa-envelope"></i> Get In Touch</a>
-        <a href="./Images/Prashantrk CV Updated.pdf" download class="btn-outline"><i class="fas fa-download"></i>
+        <a href="Images/Prashantrk CV Updated.pdf" download class="btn-outline"><i class="fas fa-download"></i>
           Download CV</a>
       </div>
       <div class="hero-contacts">
@@ -732,24 +732,20 @@
         btn.innerHTML = 'Sending...';
 
         const formData = {
-
           name: document.getElementById('name').value,
-
           email: document.getElementById('email').value,
-
           subject: document.getElementById('subject').value,
-
           message: document.getElementById('message').value
         };
 
         try {
 
           const response = await fetch(scriptURL, {
-
             method: 'POST',
-
+            headers: {
+              'Content-Type': 'application/json'
+            },
             body: JSON.stringify(formData)
-
           });
 
           const result = await response.json();
@@ -758,11 +754,18 @@
 
             btn.innerHTML = 'Message Sent ✔';
 
+            // Form Clear
             document.getElementById('contactForm').reset();
+
+          } else {
+
+            btn.innerHTML = 'Failed';
 
           }
 
         } catch (error) {
+
+          console.error(error);
 
           btn.innerHTML = 'Error';
 
@@ -770,7 +773,7 @@
 
         setTimeout(() => {
 
-          btn.innerHTML = 'Send Message';
+          btn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message';
 
         }, 3000);
 
