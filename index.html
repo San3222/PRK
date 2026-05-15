@@ -2,703 +2,792 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prashant R. Kamble | HR & Payroll Expert</title>
-    <meta name="description"
-        content="Portfolio of Prashant R. Kamble – Payroll & Compliance Manager with 15+ years of experience.">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Raleway:wght@300;400;500;600&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prashant R. Kamble | HR & Payroll Expert</title>
+  <meta name="description"
+    content="Portfolio of Prashant R. Kamble – Payroll & Compliance Manager with 15+ years of experience.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Raleway:wght@300;400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-    <!-- ── Star Canvas Background ── -->
-    <canvas id="starfield"></canvas>
+  <!-- ── Star Canvas Background ── -->
+  <canvas id="starfield"></canvas>
 
-    <!-- ── Scroll Progress Bar ── -->
-    <div class="scroll-bar">
-        <div class="scroll-fill" id="scrollFill"></div>
+  <!-- ── Scroll Progress Bar ── -->
+  <div class="scroll-bar">
+    <div class="scroll-fill" id="scrollFill"></div>
+  </div>
+
+  <!-- ══════════════ HEADER ══════════════ -->
+  <header id="header">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-initials">PRK</span>
+        <span class="logo-name">Prashant <span class="gold">Kamble</span></span>
+      </div>
+      <nav class="desktop-nav">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#expertise" class="nav-link">Expertise</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
     </div>
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#home" class="mob-link">Home</a>
+      <a href="#about" class="mob-link">About</a>
+      <a href="#expertise" class="mob-link">Expertise</a>
+      <a href="#experience" class="mob-link">Experience</a>
+      <a href="#skills" class="mob-link">Skills</a>
+      <a href="#contact" class="mob-link">Contact</a>
+    </div>
+  </header>
 
-    <!-- ══════════════ HEADER ══════════════ -->
-    <header id="header">
-        <div class="header-inner">
-            <div class="logo">
-                <span class="logo-initials">PRK</span>
-                <span class="logo-name">Prashant <span class="gold">Kamble</span></span>
-            </div>
-            <nav class="desktop-nav">
-                <a href="#home" class="nav-link active">Home</a>
-                <a href="#about" class="nav-link">About</a>
-                <a href="#expertise" class="nav-link">Expertise</a>
-                <a href="#experience" class="nav-link">Experience</a>
-                <a href="#skills" class="nav-link">Skills</a>
-                <a href="#contact" class="nav-link">Contact</a>
-            </nav>
-            <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">
-                <span></span><span></span><span></span>
-            </button>
-        </div>
-        <div class="mobile-nav" id="mobileNav">
-            <a href="#home" class="mob-link">Home</a>
-            <a href="#about" class="mob-link">About</a>
-            <a href="#expertise" class="mob-link">Expertise</a>
-            <a href="#experience" class="mob-link">Experience</a>
-            <a href="#skills" class="mob-link">Skills</a>
-            <a href="#contact" class="mob-link">Contact</a>
-        </div>
-    </header>
-
-    <!-- ══════════════ HERO ══════════════ -->
-    <section id="home" class="hero">
-        <div class="hero-content reveal">
-            <p class="hero-tag"><i class="fas fa-star-of-david"></i> HR &amp; Payroll Professional</p>
-            <h1 class="hero-name">Prashant R. <span class="gold">Kamble</span></h1>
-            <div class="hero-role">
-                <span class="typing-wrap"><span class="typing" id="typing"></span><span
-                        class="cursor-blink">|</span></span>
-            </div>
-            <p class="hero-desc">Nearly 15 years of expertise in Payroll Management, Statutory Compliance, Industrial
-                Relations &amp; HR Operations across PAN India. Driving precision and people-first excellence.</p>
-            <div class="hero-stats">
-                <div class="hstat"><span class="hstat-n">15+</span><span class="hstat-l">Years Experience</span></div>
-                <div class="hstat-div"></div>
-                <div class="hstat"><span class="hstat-n">500+</span><span class="hstat-l">Employees Managed</span></div>
-                <div class="hstat-div"></div>
-                <div class="hstat"><span class="hstat-n">6</span><span class="hstat-l">Companies</span></div>
-            </div>
-            <div class="hero-btns">
-                <a href="#contact" class="btn-primary"><i class="fas fa-envelope"></i> Get In Touch</a>
-                <a href="#experience" class="btn-outline"><i class="fas fa-briefcase"></i> View Experience</a>
-            </div>
-            <div class="hero-contacts">
-                <a href="mailto:prashantrk@hotmail.com" class="hc-item"><i class="fas fa-envelope"></i>
-                    prashantrk@hotmail.com</a>
-                <a href="tel:+918450964422" class="hc-item"><i class="fas fa-phone"></i> 8450964422</a>
-                <span class="hc-item"><i class="fas fa-map-marker-alt"></i> Mumbai, India</span>
-            </div>
-        </div>
-        <div class="hero-visual reveal-right">
-            <div class="orbit-ring ring1"></div>
-            <div class="orbit-ring ring2"></div>
-            <div class="orbit-ring ring3"></div>
-            <div class="avatar-wrap">
-                <div class="avatar-circle">
+  <!-- ══════════════ HERO ══════════════ -->
+  <section id="home" class="hero">
+    <div class="hero-content reveal">
+      <p class="hero-tag"><i class="fas fa-star-of-david"></i> HR &amp; Payroll Professional</p>
+      <h1 class="hero-name">Prashant R. <span class="gold">K</span></h1>
+      <div class="hero-role">
+        <span class="typing-wrap"><span class="typing" id="typing"></span><span class="cursor-blink">|</span></span>
+      </div>
+      <p class="hero-desc">Nearly 15 years of expertise in Payroll Management, Statutory Compliance, Industrial
+        Relations &amp; HR Operations across PAN India. Driving precision and people-first excellence.</p>
+      <div class="hero-stats">
+        <div class="hstat"><span class="hstat-n">15+</span><span class="hstat-l">Years Experience</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-n">7000+</span><span class="hstat-l">Employees Managed</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hstat-n">6</span><span class="hstat-l">Companies</span></div>
+      </div>
+      <div class="hero-btns">
+        <a href="#contact" class="btn-primary"><i class="fas fa-envelope"></i> Get In Touch</a>
+        <a href="./Images/Prashantrk CV Updated.pdf" download class="btn-outline"><i class="fas fa-download"></i>
+          Download CV</a>
+      </div>
+      <div class="hero-contacts">
+        <a href="mailto:prashantrk@hotmail.com" class="hc-item"><i class="fas fa-envelope"></i>
+          prashantrk@hotmail.com</a>
+        <a href="tel:+918450964422" class="hc-item"><i class="fas fa-phone"></i> 8450964422</a>
+        <span class="hc-item"><i class="fas fa-map-marker-alt"></i> Mumbai, India</span>
+      </div>
+    </div>
+    <div class="hero-visual reveal-right">
+      <div class="orbit-ring ring1"></div>
+      <div class="orbit-ring ring2"></div>
+      <div class="orbit-ring ring3"></div>
+      <div class="avatar-wrap">
+        <!-- <div class="avatar-circle">
                     <span class="avatar-text">PRK</span>
-                </div>
-                <div class="orbit-dot od1"><i class="fas fa-file-invoice-dollar"></i></div>
-                <div class="orbit-dot od2"><i class="fas fa-users"></i></div>
-                <div class="orbit-dot od3"><i class="fas fa-balance-scale"></i></div>
-                <div class="orbit-dot od4"><i class="fas fa-chart-line"></i></div>
-            </div>
-            <div class="exp-badge">
-                <span class="exp-n">15+</span>
-                <span class="exp-t">Years</span>
-            </div>
+                </div> -->
+        <div class="avatar-circle">
+          <img src="Images/WhatsApp Image 2026-05-15 at 12.45.24.jpeg">
         </div>
-        <div class="scroll-hint"><i class="fas fa-chevron-down"></i></div>
-    </section>
+        <div class="orbit-dot od1"><i class="fas fa-file-invoice-dollar"></i></div>
+        <div class="orbit-dot od2"><i class="fas fa-users"></i></div>
+        <div class="orbit-dot od3"><i class="fas fa-balance-scale"></i></div>
+        <div class="orbit-dot od4"><i class="fas fa-chart-line"></i></div>
+      </div>
+      <div class="exp-badge">
+        <span class="exp-n">15+</span>
+        <span class="exp-t">Years</span>
+      </div>
+    </div>
+    <div class="scroll-hint"><i class="fas fa-chevron-down"></i></div>
+  </section>
 
-    <!-- ══════════════ ABOUT ══════════════ -->
-    <section id="about" class="section about">
-        <div class="container">
-            <div class="section-hdr reveal">
-                <span class="section-tag">Who I Am</span>
-                <h2 class="section-title">About <span class="gold">Me</span></h2>
-                <div class="title-line"></div>
+  <!-- ══════════════ ABOUT ══════════════ -->
+  <section id="about" class="section about">
+    <div class="container">
+      <div class="section-hdr reveal">
+        <span class="section-tag">Who I Am</span>
+        <h2 class="section-title">About <span class="gold">Me</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-left reveal">
+          <div class="about-card-wrap">
+            <div class="about-avatar">
+              <div class="aa-circle">
+                <img src="Images/WhatsApp Image 2026-05-15 at 12.45.24.jpeg">
+              </div>
+              <!-- <div class="aa-circle"><span>PRK</span></div> -->
+              <div class="aa-glow"></div>
             </div>
-            <div class="about-grid">
-                <div class="about-left reveal">
-                    <div class="about-card-wrap">
-                        <div class="about-avatar">
-                            <div class="aa-circle">
-                                <img src="Images/WhatsApp Image 2026-05-15 at 10.06.36.jpeg">
-                            </div>
-                            <!-- <div class="aa-circle"><span>PRK</span></div> -->
-                            <div class="aa-glow"></div>
-                        </div>
-                        <div class="about-meta">
-                            <div class="meta-item"><i class="fas fa-user"></i>
-                                <div><strong>Prashant R. Kamble</strong></div>
-                            </div>
-                            <div class="meta-item"><i class="fas fa-envelope"></i>
-                                <div><a href="mailto:prashantrk@hotmail.com">prashantrk@hotmail.com</a></div>
-                            </div>
-                            <div class="meta-item"><i class="fas fa-phone"></i>
-                                <div>8450964422 / 9145172917</div>
-                            </div>
-                            <div class="meta-item"><i class="fas fa-map-marker-alt"></i>
-                                <div>Vikhroli (East), Mumbai</div>
-                            </div>
-                            <div class="meta-item"><i class="fas fa-calendar-alt"></i>
-                                <div>DOB: June 19, 1987</div>
-                            </div>
-                            <div class="meta-item"><i class="fas fa-language"></i>
-                                <div>English, Marathi, Hindi</div>
-                            </div>
-                            <div class="meta-item"><i class="fas fa-heart"></i>
-                                <div>Carom, Chess, Music, Travel</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-right reveal-right">
-                    <h3 class="about-heading">Result-Driven <span class="gold">HR Professional</span></h3>
-                    <p class="about-para">A result-driven HR and Payroll professional with nearly <strong>15
-                            years</strong> of comprehensive experience spanning payroll management, statutory
-                        compliance, industrial relations, and employee engagement across various industries in India.
-                    </p>
-                    <p class="about-para">Currently serving as <strong>Manager – HR &amp; Compliance</strong> at Pillars
-                        of Puneet Pvt. Ltd., overseeing end-to-end payroll and statutory compliance for <strong>1500+
-                            employees</strong> deployed across branches PAN India.</p>
-                    <p class="about-para">Recognized for maintaining <strong>100% accuracy</strong> in payroll delivery,
-                        ensuring timely statutory compliance, and fostering a productive, engaged workforce through
-                        innovative HR initiatives.</p>
-                    <div class="value-chips">
-                        <span class="vchip"><i class="fas fa-check-circle"></i> 100% Payroll Accuracy</span>
-                        <span class="vchip"><i class="fas fa-check-circle"></i> PAN India Operations</span>
-                        <span class="vchip"><i class="fas fa-check-circle"></i> Legal Compliance Expert</span>
-                        <span class="vchip"><i class="fas fa-check-circle"></i> People-First Leader</span>
-                    </div>
-                    <div class="edu-block">
-                        <h4 class="edu-title"><i class="fas fa-graduation-cap"></i> Education</h4>
-                        <div class="edu-items">
-                            <div class="edu-item">
-                                <span class="edu-yr">2008</span>
-                                <div><strong>B.A.</strong> – Mumbai University Arts &amp; Science College, Kinhavli
-                                </div>
-                            </div>
-                            <div class="edu-item">
-                                <span class="edu-yr">2005</span>
-                                <div><strong>HSC</strong> – S.C.S.C. Vidhalaya, Kinhavli (Pune Board)</div>
-                            </div>
-                            <div class="edu-item">
-                                <span class="edu-yr">2002</span>
-                                <div><strong>SSC</strong> – Samata Mahavidhalaya, Mugoan (Pune Board)</div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <div class="about-meta">
+              <div class="meta-item"><i class="fas fa-user"></i>
+                <div><strong>Prashant R. Kamble</strong></div>
+              </div>
+              <div class="meta-item"><i class="fas fa-envelope"></i>
+                <div><a href="mailto:prashantrk@hotmail.com">prashantrk@hotmail.com</a></div>
+              </div>
+              <div class="meta-item"><i class="fas fa-phone"></i>
+                <div>8450964422 / 9145172917</div>
+              </div>
+              <div class="meta-item"><i class="fas fa-map-marker-alt"></i>
+                <div>Vikhroli (East), Mumbai</div>
+              </div>
+              <div class="meta-item"><i class="fas fa-calendar-alt"></i>
+                <div>DOB: June 19, 1987</div>
+              </div>
+              <div class="meta-item"><i class="fas fa-language"></i>
+                <div>English, Marathi, Hindi</div>
+              </div>
+              <div class="meta-item"><i class="fas fa-heart"></i>
+                <div>Carom, Chess, Music, Travel</div>
+              </div>
             </div>
+          </div>
         </div>
-    </section>
-
-    <!-- ══════════════ EXPERTISE ══════════════ -->
-    <section id="expertise" class="section expertise">
-        <div class="container">
-            <div class="section-hdr reveal">
-                <span class="section-tag">Core Competencies</span>
-                <h2 class="section-title">Areas of <span class="gold">Expertise</span></h2>
-                <div class="title-line"></div>
+        <div class="about-right reveal-right">
+          <h3 class="about-heading">Result-Driven <span class="gold">HR Professional</span></h3>
+          <p class="about-para">A result-driven HR and Payroll professional with nearly <strong>15
+              years</strong> of comprehensive experience spanning payroll management, statutory
+            compliance, industrial relations, and employee engagement across various industries in India.
+          </p>
+          <p class="about-para">Currently serving as <strong>Manager – HR &amp; Compliance</strong> at Pillars
+            of Puneet Pvt. Ltd., overseeing end-to-end payroll and statutory compliance for <strong>7000+
+              employees</strong> deployed across branches PAN India.</p>
+          <p class="about-para">Recognized for maintaining <strong>100% accuracy</strong> in payroll delivery,
+            ensuring timely statutory compliance, and fostering a productive, engaged workforce through
+            innovative HR initiatives.</p>
+          <div class="value-chips">
+            <span class="vchip"><i class="fas fa-check-circle"></i> 100% Payroll Accuracy</span>
+            <span class="vchip"><i class="fas fa-check-circle"></i> PAN India Operations</span>
+            <span class="vchip"><i class="fas fa-check-circle"></i> Legal Compliance Expert</span>
+            <span class="vchip"><i class="fas fa-check-circle"></i> People-First Leader</span>
+          </div>
+          <div class="edu-block">
+            <h4 class="edu-title"><i class="fas fa-graduation-cap"></i> Education</h4>
+            <div class="edu-items">
+              <div class="edu-item">
+                <span class="edu-yr">2008</span>
+                <div><strong>B.A.</strong> – Mumbai University Arts &amp; Science College, Kinhavli
+                </div>
+              </div>
+              <div class="edu-item">
+                <span class="edu-yr">2005</span>
+                <div><strong>HSC</strong> – S.C.S.C. Vidhalaya, Kinhavli (Pune Board)</div>
+              </div>
+              <div class="edu-item">
+                <span class="edu-yr">2002</span>
+                <div><strong>SSC</strong> – Samata Mahavidhalaya, Mugoan (Pune Board)</div>
+              </div>
             </div>
-            <div class="expertise-grid">
-
-                <div class="exp-card reveal">
-                    <div class="exc-icon"><i class="fas fa-file-invoice-dollar"></i></div>
-                    <h3>Payroll Management</h3>
-                    <ul>
-                        <li>End-to-end payroll for 1500+ employees</li>
-                        <li>Biometric attendance &amp; time management</li>
-                        <li>Salary variance checking &amp; correction</li>
-                        <li>Income tax computation &amp; TDS</li>
-                        <li>F&amp;F processing &amp; leave encashment</li>
-                        <li>Bank salary transfer statements</li>
-                    </ul>
-                </div>
-
-                <div class="exp-card reveal" style="animation-delay:.1s">
-                    <div class="exc-icon"><i class="fas fa-balance-scale"></i></div>
-                    <h3>Statutory Compliance</h3>
-                    <ul>
-                        <li>PF, ESIC, P. Tax, MLWF challans</li>
-                        <li>Quarterly &amp; annual return filing</li>
-                        <li>Labour license renewal &amp; registration</li>
-                        <li>Shops &amp; Establishment compliance</li>
-                        <li>PF &amp; ESIC inspections &amp; hearings</li>
-                        <li>Minimum wages monitoring</li>
-                    </ul>
-                </div>
-
-                <div class="exp-card reveal" style="animation-delay:.2s">
-                    <div class="exc-icon"><i class="fas fa-users"></i></div>
-                    <h3>HR Operations</h3>
-                    <ul>
-                        <li>Manpower planning &amp; recruitment</li>
-                        <li>Onboarding, induction &amp; training</li>
-                        <li>Employee relations &amp; grievance handling</li>
-                        <li>Exit interviews &amp; full &amp; final settlement</li>
-                        <li>HR MIS &amp; data analysis</li>
-                        <li>HRIS maintenance</li>
-                    </ul>
-                </div>
-
-                <div class="exp-card reveal" style="animation-delay:.3s">
-                    <div class="exc-icon"><i class="fas fa-shield-alt"></i></div>
-                    <h3>Vendor Management</h3>
-                    <ul>
-                        <li>Vendor sourcing &amp; documentation</li>
-                        <li>Compliance audits for vendors</li>
-                        <li>Invoice &amp; salary payment checking</li>
-                        <li>PR/PO follow-ups &amp; payments</li>
-                        <li>HO co-ordination for bill clearance</li>
-                        <li>Contractor compliance submissions</li>
-                    </ul>
-                </div>
-
-                <div class="exp-card reveal" style="animation-delay:.4s">
-                    <div class="exc-icon"><i class="fas fa-heart-pulse"></i></div>
-                    <h3>Insurance &amp; Claims</h3>
-                    <ul>
-                        <li>Group Mediclaim &amp; accident policies</li>
-                        <li>Term Life policy management</li>
-                        <li>TPA &amp; insurance co. co-ordination</li>
-                        <li>Medical claim settlements</li>
-                        <li>Health check-up camp organization</li>
-                        <li>Employee emergency support</li>
-                    </ul>
-                </div>
-
-                <div class="exp-card reveal" style="animation-delay:.5s">
-                    <div class="exc-icon"><i class="fas fa-star"></i></div>
-                    <h3>Employee Engagement</h3>
-                    <ul>
-                        <li>Cultural events &amp; festival celebrations</li>
-                        <li>Reward &amp; recognition programs</li>
-                        <li>Cricket tournaments &amp; team activities</li>
-                        <li>Town hall &amp; birthday celebrations</li>
-                        <li>Incentive scheme design</li>
-                        <li>Engagement calendars &amp; communication</li>
-                    </ul>
-                </div>
-
-            </div>
+          </div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <!-- ══════════════ EXPERIENCE ══════════════ -->
-    <section id="experience" class="section experience">
-        <div class="container">
-            <div class="section-hdr reveal">
-                <span class="section-tag">My Journey</span>
-                <h2 class="section-title">Work <span class="gold">Experience</span></h2>
-                <div class="title-line"></div>
-            </div>
-            <div class="timeline">
+  <!-- ══════════════ EXPERTISE ══════════════ -->
+  <section id="expertise" class="section expertise">
+    <div class="container">
+      <div class="section-hdr reveal">
+        <span class="section-tag">Core Competencies</span>
+        <h2 class="section-title">Areas of <span class="gold">Expertise</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="expertise-grid">
 
-                <div class="tl-item reveal">
-                    <div class="tl-dot"></div>
-                    <div class="tl-date">Jan 2024 – Present</div>
-                    <div class="tl-card">
-                        <div class="tl-badge current">Current</div>
-                        <h3>Manager – HR &amp; Compliance</h3>
-                        <h4><i class="fas fa-building"></i> Pillars of Puneet Pvt. Ltd.</h4>
-                        <p>Leading HR and statutory compliance operations for 1500+ in-house employees deployed across
-                            PAN India branches.</p>
-                        <ul class="tl-achievements">
-                            <li><i class="fas fa-star"></i> End-to-end payroll with 100% accuracy for 1500+ employees
-                            </li>
-                            <li><i class="fas fa-star"></i> Biometric attendance management &amp; leave records</li>
-                            <li><i class="fas fa-star"></i> TDS computation and income tax salary calculations</li>
-                            <li><i class="fas fa-star"></i> Liaise with PF, Labour Office, PT &amp; ESIC departments
-                            </li>
-                            <li><i class="fas fa-star"></i> Insurance &amp; mediclaim management; support for
-                                emergencies</li>
-                        </ul>
-                        <div class="tl-tags">
-                            <span>SAP</span><span>Payroll</span><span>PF/ESIC</span><span>TDS</span><span>HR MIS</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="tl-item tl-right reveal-right">
-                    <div class="tl-dot"></div>
-                    <div class="tl-date">Sep 2021 – Dec 2023</div>
-                    <div class="tl-card">
-                        <h3>Assistant Manager – Payroll &amp; Compliance</h3>
-                        <h4><i class="fas fa-building"></i> COMnet Solutions Private Limited</h4>
-                        <p>Managed payroll processing, statutory compliance, and audit co-ordination across the
-                            organization.</p>
-                        <div class="tl-tags">
-                            <span>Payroll</span><span>Compliance</span><span>Audit</span><span>SPINE Software</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="tl-item reveal">
-                    <div class="tl-dot"></div>
-                    <div class="tl-date">Oct 2020 – Aug 2021</div>
-                    <div class="tl-card">
-                        <h3>Assistant Manager – HR &amp; IR (Regional)</h3>
-                        <h4><i class="fas fa-building"></i> FM India Supply Chain Pvt. Ltd.</h4>
-                        <p>Handled industrial relations, compliance, and regional HR operations across supply chain
-                            facilities.</p>
-                        <div class="tl-tags">
-                            <span>IR</span><span>Compliance</span><span>Regional HR</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="tl-item tl-right reveal-right">
-                    <div class="tl-dot"></div>
-                    <div class="tl-date">Sep 2018 – Jul 2020</div>
-                    <div class="tl-card">
-                        <h3>Assistant Manager – HR Compliance &amp; Audit</h3>
-                        <h4><i class="fas fa-building"></i> Updater Services Pvt. Ltd.</h4>
-                        <p>Oversaw statutory compliance, internal audits, and HR policy implementation across business
-                            units.</p>
-                        <div class="tl-tags">
-                            <span>Audit</span><span>Compliance</span><span>HR Policy</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="tl-item reveal">
-                    <div class="tl-dot"></div>
-                    <div class="tl-date">Dec 2012 – Aug 2018</div>
-                    <div class="tl-card">
-                        <h3>Team Leader – Compliance</h3>
-                        <h4><i class="fas fa-building"></i> Property Solutions India Pvt. Ltd. (Kalpataru Group)</h4>
-                        <p>Led the compliance team for one of India's premier real estate groups, managing statutory
-                            requirements and labour law adherence for 5+ years.</p>
-                        <div class="tl-tags">
-                            <span>Team Lead</span><span>Labour Law</span><span>Kalpataru</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="tl-item tl-right reveal-right">
-                    <div class="tl-dot"></div>
-                    <div class="tl-date">Jan 2010 – Dec 2012</div>
-                    <div class="tl-card">
-                        <h3>Officer – Compliance</h3>
-                        <h4><i class="fas fa-building"></i> IL&amp;FS Property Management Services Ltd.</h4>
-                        <div class="tl-tags"><span>Compliance</span><span>IL&amp;FS</span></div>
-                    </div>
-                </div>
-
-                <div class="tl-item reveal">
-                    <div class="tl-dot"></div>
-                    <div class="tl-date">May 2005 – Jan 2010</div>
-                    <div class="tl-card">
-                        <h3>HR Assistant</h3>
-                        <h4><i class="fas fa-building"></i> Handiman Services Ltd.</h4>
-                        <p>Started career in HR operations, supporting payroll, documentation and employee
-                            administration.</p>
-                        <div class="tl-tags"><span>HR Operations</span><span>Payroll</span></div>
-                    </div>
-                </div>
-
-            </div>
+        <div class="exp-card reveal">
+          <div class="exc-icon"><i class="fas fa-file-invoice-dollar"></i></div>
+          <h3>Payroll Management</h3>
+          <ul>
+            <li>End-to-end payroll for 1500+ employees</li>
+            <li>Biometric attendance &amp; time management</li>
+            <li>Salary variance checking &amp; correction</li>
+            <li>Income tax computation &amp; TDS</li>
+            <li>F&amp;F processing &amp; leave encashment</li>
+            <li>Bank salary transfer statements</li>
+          </ul>
         </div>
-    </section>
 
-    <!-- ══════════════ SKILLS ══════════════ -->
-    <section id="skills" class="section skills-sec">
-        <div class="container">
-            <div class="section-hdr reveal">
-                <span class="section-tag">Tools &amp; Technologies</span>
-                <h2 class="section-title">Skills &amp; <span class="gold">Proficiency</span></h2>
-                <div class="title-line"></div>
-            </div>
-            <div class="skills-grid">
-                <div class="skill-group reveal">
-                    <h4 class="sg-title"><i class="fas fa-desktop"></i> Payroll Software</h4>
-                    <div class="skill-bar-list">
-                        <div class="sbar-item"><span>JD ERP / SAP</span>
-                            <div class="sbar-track">
-                                <div class="sbar-fill" data-w="90"></div>
-                            </div><span class="sbar-pct">90%</span>
-                        </div>
-                        <div class="sbar-item"><span>SPINE Payroll</span>
-                            <div class="sbar-track">
-                                <div class="sbar-fill" data-w="88"></div>
-                            </div><span class="sbar-pct">88%</span>
-                        </div>
-                        <div class="sbar-item"><span>Timelabs</span>
-                            <div class="sbar-track">
-                                <div class="sbar-fill" data-w="85"></div>
-                            </div><span class="sbar-pct">85%</span>
-                        </div>
-                        <div class="sbar-item"><span>Smooth Pay Pack</span>
-                            <div class="sbar-track">
-                                <div class="sbar-fill" data-w="80"></div>
-                            </div><span class="sbar-pct">80%</span>
-                        </div>
-                        <div class="sbar-item"><span>Outsource Payroll</span>
-                            <div class="sbar-track">
-                                <div class="sbar-fill" data-w="78"></div>
-                            </div><span class="sbar-pct">78%</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="skill-group reveal" style="animation-delay:.1s">
-                    <h4 class="sg-title"><i class="fas fa-table"></i> MS Office &amp; Tools</h4>
-                    <div class="skill-bar-list">
-                        <div class="sbar-item"><span>MS Excel (Advanced)</span>
-                            <div class="sbar-track">
-                                <div class="sbar-fill" data-w="92"></div>
-                            </div><span class="sbar-pct">92%</span>
-                        </div>
-                        <div class="sbar-item"><span>VLOOKUP / HLOOKUP</span>
-                            <div class="sbar-track">
-                                <div class="sbar-fill" data-w="90"></div>
-                            </div><span class="sbar-pct">90%</span>
-                        </div>
-                        <div class="sbar-item"><span>Pivot Tables &amp; Charts</span>
-                            <div class="sbar-track">
-                                <div class="sbar-fill" data-w="88"></div>
-                            </div><span class="sbar-pct">88%</span>
-                        </div>
-                        <div class="sbar-item"><span>MS Word</span>
-                            <div class="sbar-track">
-                                <div class="sbar-fill" data-w="85"></div>
-                            </div><span class="sbar-pct">85%</span>
-                        </div>
-                        <div class="sbar-item"><span>PowerPoint</span>
-                            <div class="sbar-track">
-                                <div class="sbar-fill" data-w="80"></div>
-                            </div><span class="sbar-pct">80%</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="skill-group reveal" style="animation-delay:.2s">
-                    <h4 class="sg-title"><i class="fas fa-gavel"></i> Statutory &amp; Legal</h4>
-                    <div class="skill-badge-grid">
-                        <span class="sbadge">Provident Fund (PF)</span>
-                        <span class="sbadge">ESIC</span>
-                        <span class="sbadge">Professional Tax</span>
-                        <span class="sbadge">TDS / Income Tax</span>
-                        <span class="sbadge">MLWF</span>
-                        <span class="sbadge">Contract Labour Act</span>
-                        <span class="sbadge">Minimum Wages Act</span>
-                        <span class="sbadge">Shops &amp; Estab. Act</span>
-                        <span class="sbadge">Statutory Bonus</span>
-                        <span class="sbadge">Gratuity Act</span>
-                        <span class="sbadge">Labour License</span>
-                        <span class="sbadge">Annual Returns</span>
-                    </div>
-                </div>
-                <div class="skill-group reveal" style="animation-delay:.3s">
-                    <h4 class="sg-title"><i class="fas fa-chart-bar"></i> HR Functions</h4>
-                    <div class="skill-badge-grid">
-                        <span class="sbadge">Payroll Processing</span>
-                        <span class="sbadge">HR MIS Reporting</span>
-                        <span class="sbadge">HRIS Management</span>
-                        <span class="sbadge">Recruitment</span>
-                        <span class="sbadge">Onboarding</span>
-                        <span class="sbadge">Exit Management</span>
-                        <span class="sbadge">Attrition Analysis</span>
-                        <span class="sbadge">Employee Engagement</span>
-                        <span class="sbadge">Vendor Management</span>
-                        <span class="sbadge">Insurance Claims</span>
-                        <span class="sbadge">Biometric Systems</span>
-                        <span class="sbadge">Industrial Relations</span>
-                    </div>
-                </div>
-            </div>
+        <div class="exp-card reveal" style="animation-delay:.1s">
+          <div class="exc-icon"><i class="fas fa-balance-scale"></i></div>
+          <h3>Statutory Compliance</h3>
+          <ul>
+            <li>PF, ESIC, P. Tax, MLWF challans</li>
+            <li>Quarterly &amp; annual return filing</li>
+            <li>Labour license renewal &amp; registration</li>
+            <li>Shops &amp; Establishment compliance</li>
+            <li>PF &amp; ESIC inspections &amp; hearings</li>
+            <li>Minimum wages monitoring</li>
+          </ul>
         </div>
-    </section>
 
-    <!-- ══════════════ CONTACT ══════════════ -->
-    <section id="contact" class="section contact">
-        <div class="container">
-            <div class="section-hdr reveal">
-                <span class="section-tag">Let's Connect</span>
-                <h2 class="section-title">Get In <span class="gold">Touch</span></h2>
-                <div class="title-line"></div>
-            </div>
-            <div class="contact-grid">
-                <div class="contact-info reveal">
-                    <h3>Open to <span class="gold">Opportunities</span></h3>
-                    <p>Available for HR Manager, Payroll Manager, Compliance Manager, and Senior HR roles across Mumbai
-                        and PAN India.</p>
-                    <div class="ci-items">
-                        <a href="mailto:prashantrk@hotmail.com" class="ci-item">
-                            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
-                            <div><strong>Email</strong><span>prashantrk@hotmail.com</span></div>
-                        </a>
-                        <a href="mailto:kambleprashant97@gmail.com" class="ci-item">
-                            <div class="ci-icon"><i class="fas fa-envelope"></i></div>
-                            <div><strong>Alternate Email</strong><span>kambleprashant97@gmail.com</span></div>
-                        </a>
-                        <a href="tel:+918450964422" class="ci-item">
-                            <div class="ci-icon"><i class="fas fa-phone"></i></div>
-                            <div><strong>Phone</strong><span>+91 8450964422</span></div>
-                        </a>
-                        <a href="tel:+919145172917" class="ci-item">
-                            <div class="ci-icon"><i class="fas fa-phone"></i></div>
-                            <div><strong>Alternate</strong><span>+91 9145172917</span></div>
-                        </a>
-                        <div class="ci-item">
-                            <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
-                            <div><strong>Location</strong><span>Vikhroli (East), Mumbai – 400 083</span></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="contact-form-wrap reveal-right">
-                    <form class="contact-form" id="contactForm">
-                        <div class="fg">
-                            <label>Your Name</label>
-                            <input type="text" placeholder="Enter your name" required>
-                        </div>
-                        <div class="fg">
-                            <label>Email Address</label>
-                            <input type="email" placeholder="Enter your email" required>
-                        </div>
-                        <div class="fg">
-                            <label>Subject</label>
-                            <input type="text" placeholder="Job opportunity / Collaboration">
-                        </div>
-                        <div class="fg">
-                            <label>Message</label>
-                            <textarea rows="5" placeholder="Tell me about the role or how I can help..."></textarea>
-                        </div>
-                        <button type="submit" class="btn-primary form-submit"><i class="fas fa-paper-plane"></i> Send
-                            Message</button>
-                    </form>
-                </div>
-            </div>
+        <div class="exp-card reveal" style="animation-delay:.2s">
+          <div class="exc-icon"><i class="fas fa-users"></i></div>
+          <h3>HR Operations</h3>
+          <ul>
+            <li>Manpower planning &amp; recruitment</li>
+            <li>Onboarding, induction &amp; training</li>
+            <li>Employee relations &amp; grievance handling</li>
+            <li>Exit interviews &amp; full &amp; final settlement</li>
+            <li>HR MIS &amp; data analysis</li>
+            <li>HRIS maintenance</li>
+          </ul>
         </div>
-    </section>
 
-    <!-- ══════════════ FOOTER ══════════════ -->
-    <footer>
-        <div class="footer-inner">
-            <div class="footer-logo">
-                <span class="logo-initials sm">PRK</span>
-                <span>Prashant R. Kamble</span>
-            </div>
-            <p class="footer-sub">HR &amp; Payroll Manager · 15+ Years of Excellence</p>
-            <div class="footer-links">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#expertise">Expertise</a>
-                <a href="#experience">Experience</a>
-                <a href="#skills">Skills</a>
-                <a href="#contact">Contact</a>
-            </div>
-            <p class="footer-copy">&copy; <span id="yr"></span> Prashant R. Kamble. All rights reserved. <br><span
-                    class="footer-credit">Designed with <i class="fas fa-star" style="color:#C9A84C"></i>
-                    precision</span></p>
+        <div class="exp-card reveal" style="animation-delay:.3s">
+          <div class="exc-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Vendor Management</h3>
+          <ul>
+            <li>Vendor sourcing &amp; documentation</li>
+            <li>Compliance audits for vendors</li>
+            <li>Invoice &amp; salary payment checking</li>
+            <li>PR/PO follow-ups &amp; payments</li>
+            <li>HO co-ordination for bill clearance</li>
+            <li>Contractor compliance submissions</li>
+          </ul>
         </div>
-    </footer>
 
-    <button class="btt" id="btt" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+        <div class="exp-card reveal" style="animation-delay:.4s">
+          <div class="exc-icon"><i class="fas fa-heart-pulse"></i></div>
+          <h3>Insurance &amp; Claims</h3>
+          <ul>
+            <li>Group Mediclaim &amp; accident policies</li>
+            <li>Term Life policy management</li>
+            <li>TPA &amp; insurance co. co-ordination</li>
+            <li>Medical claim settlements</li>
+            <li>Health check-up camp organization</li>
+            <li>Employee emergency support</li>
+          </ul>
+        </div>
 
-    <script>
-        const canvas = document.getElementById('starfield');
-        const ctx = canvas.getContext('2d');
-        let stars = [];
-        function resize() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
-        resize();
-        window.addEventListener('resize', () => { resize(); initStars(); });
-        function initStars() {
-            stars = [];
-            const n = Math.floor((canvas.width * canvas.height) / 4000);
-            for (let i = 0; i < n; i++) {
-                stars.push({
-                    x: Math.random() * canvas.width,
-                    y: Math.random() * canvas.height,
-                    r: Math.random() * 1.6 + 0.2,
-                    a: Math.random(),
-                    da: (Math.random() - 0.5) * 0.008,
-                    speed: Math.random() * 0.15 + 0.05,
-                    color: Math.random() < 0.5 ? 'rgba(176,196,222,' : 'rgba(201,168,76,'
-                });
-            }
+        <div class="exp-card reveal" style="animation-delay:.5s">
+          <div class="exc-icon"><i class="fas fa-star"></i></div>
+          <h3>Employee Engagement</h3>
+          <ul>
+            <li>Cultural events &amp; festival celebrations</li>
+            <li>Reward &amp; recognition programs</li>
+            <li>Cricket tournaments &amp; team activities</li>
+            <li>Town hall &amp; birthday celebrations</li>
+            <li>Incentive scheme design</li>
+            <li>Engagement calendars &amp; communication</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ EXPERIENCE ══════════════ -->
+  <section id="experience" class="section experience">
+    <div class="container">
+      <div class="section-hdr reveal">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Work <span class="gold">Experience</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="timeline">
+
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Jan 2024 – Present</div>
+          <div class="tl-card">
+            <div class="tl-badge current">Current</div>
+            <h3>Manager – HR &amp; Compliance</h3>
+            <h4><i class="fas fa-building"></i> Pillars of Puneet Pvt. Ltd.</h4>
+            <p>Leading HR and statutory compliance operations for 1500+ in-house employees deployed across
+              PAN India branches.</p>
+            <ul class="tl-achievements">
+              <li><i class="fas fa-star"></i> End-to-end payroll with 100% accuracy for 1500+ employees
+              </li>
+              <li><i class="fas fa-star"></i> Biometric attendance management &amp; leave records</li>
+              <li><i class="fas fa-star"></i> TDS computation and income tax salary calculations</li>
+              <li><i class="fas fa-star"></i> Liaise with PF, Labour Office, PT &amp; ESIC departments
+              </li>
+              <li><i class="fas fa-star"></i> Insurance &amp; mediclaim management; support for
+                emergencies</li>
+            </ul>
+            <div class="tl-tags">
+              <span>SAP</span><span>Payroll</span><span>PF/ESIC</span><span>TDS</span><span>HR MIS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item tl-right reveal-right">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Sep 2021 – Dec 2023</div>
+          <div class="tl-card">
+            <h3>Assistant Manager – Payroll &amp; Compliance</h3>
+            <h4><i class="fas fa-building"></i> COMnet Solutions Private Limited</h4>
+            <p>Managed payroll processing, statutory compliance, and audit co-ordination across the
+              organization.</p>
+            <div class="tl-tags">
+              <span>Payroll</span><span>Compliance</span><span>Audit</span><span>SPINE Software</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Oct 2020 – Aug 2021</div>
+          <div class="tl-card">
+            <h3>Assistant Manager – HR &amp; IR (Regional)</h3>
+            <h4><i class="fas fa-building"></i> FM India Supply Chain Pvt. Ltd.</h4>
+            <p>Handled industrial relations, compliance, and regional HR operations across supply chain
+              facilities.</p>
+            <div class="tl-tags">
+              <span>IR</span><span>Compliance</span><span>Regional HR</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item tl-right reveal-right">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Sep 2018 – Jul 2020</div>
+          <div class="tl-card">
+            <h3>Assistant Manager – HR Compliance &amp; Audit</h3>
+            <h4><i class="fas fa-building"></i> Updater Services Pvt. Ltd.</h4>
+            <p>Oversaw statutory compliance, internal audits, and HR policy implementation across business
+              units.</p>
+            <div class="tl-tags">
+              <span>Audit</span><span>Compliance</span><span>HR Policy</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Dec 2012 – Aug 2018</div>
+          <div class="tl-card">
+            <h3>Team Leader – Compliance</h3>
+            <h4><i class="fas fa-building"></i> Property Solutions India Pvt. Ltd. (Kalpataru Group)</h4>
+            <p>Led the compliance team for one of India's premier real estate groups, managing statutory
+              requirements and labour law adherence for 5+ years.</p>
+            <div class="tl-tags">
+              <span>Team Lead</span><span>Labour Law</span><span>Kalpataru</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tl-item tl-right reveal-right">
+          <div class="tl-dot"></div>
+          <div class="tl-date">Jan 2010 – Dec 2012</div>
+          <div class="tl-card">
+            <h3>Officer – Compliance</h3>
+            <h4><i class="fas fa-building"></i> IL&amp;FS Property Management Services Ltd.</h4>
+            <div class="tl-tags"><span>Compliance</span><span>IL&amp;FS</span></div>
+          </div>
+        </div>
+
+        <div class="tl-item reveal">
+          <div class="tl-dot"></div>
+          <div class="tl-date">May 2005 – Jan 2010</div>
+          <div class="tl-card">
+            <h3>HR Assistant</h3>
+            <h4><i class="fas fa-building"></i> Handiman Services Ltd.</h4>
+            <p>Started career in HR operations, supporting payroll, documentation and employee
+              administration.</p>
+            <div class="tl-tags"><span>HR Operations</span><span>Payroll</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ SKILLS ══════════════ -->
+  <section id="skills" class="section skills-sec">
+    <div class="container">
+      <div class="section-hdr reveal">
+        <span class="section-tag">Tools &amp; Technologies</span>
+        <h2 class="section-title">Skills &amp; <span class="gold">Proficiency</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-group reveal">
+          <h4 class="sg-title"><i class="fas fa-desktop"></i> Payroll Software</h4>
+          <div class="skill-bar-list">
+            <div class="sbar-item"><span>JD ERP / SAP</span>
+              <div class="sbar-track">
+                <div class="sbar-fill" data-w="90"></div>
+              </div><span class="sbar-pct">90%</span>
+            </div>
+            <div class="sbar-item"><span>SPINE Payroll</span>
+              <div class="sbar-track">
+                <div class="sbar-fill" data-w="88"></div>
+              </div><span class="sbar-pct">88%</span>
+            </div>
+            <div class="sbar-item"><span>Timelabs</span>
+              <div class="sbar-track">
+                <div class="sbar-fill" data-w="85"></div>
+              </div><span class="sbar-pct">85%</span>
+            </div>
+            <div class="sbar-item"><span>Smooth Pay Pack</span>
+              <div class="sbar-track">
+                <div class="sbar-fill" data-w="80"></div>
+              </div><span class="sbar-pct">80%</span>
+            </div>
+            <div class="sbar-item"><span>Outsource Payroll</span>
+              <div class="sbar-track">
+                <div class="sbar-fill" data-w="78"></div>
+              </div><span class="sbar-pct">78%</span>
+            </div>
+          </div>
+        </div>
+        <div class="skill-group reveal" style="animation-delay:.1s">
+          <h4 class="sg-title"><i class="fas fa-table"></i> MS Office &amp; Tools</h4>
+          <div class="skill-bar-list">
+            <div class="sbar-item"><span>MS Excel (Advanced)</span>
+              <div class="sbar-track">
+                <div class="sbar-fill" data-w="92"></div>
+              </div><span class="sbar-pct">92%</span>
+            </div>
+            <div class="sbar-item"><span>VLOOKUP / HLOOKUP</span>
+              <div class="sbar-track">
+                <div class="sbar-fill" data-w="90"></div>
+              </div><span class="sbar-pct">90%</span>
+            </div>
+            <div class="sbar-item"><span>Pivot Tables &amp; Charts</span>
+              <div class="sbar-track">
+                <div class="sbar-fill" data-w="88"></div>
+              </div><span class="sbar-pct">88%</span>
+            </div>
+            <div class="sbar-item"><span>MS Word</span>
+              <div class="sbar-track">
+                <div class="sbar-fill" data-w="85"></div>
+              </div><span class="sbar-pct">85%</span>
+            </div>
+            <div class="sbar-item"><span>PowerPoint</span>
+              <div class="sbar-track">
+                <div class="sbar-fill" data-w="80"></div>
+              </div><span class="sbar-pct">80%</span>
+            </div>
+          </div>
+        </div>
+        <div class="skill-group reveal" style="animation-delay:.2s">
+          <h4 class="sg-title"><i class="fas fa-gavel"></i> Statutory &amp; Legal</h4>
+          <div class="skill-badge-grid">
+            <span class="sbadge">Provident Fund (PF)</span>
+            <span class="sbadge">ESIC</span>
+            <span class="sbadge">Professional Tax</span>
+            <span class="sbadge">TDS / Income Tax</span>
+            <span class="sbadge">MLWF</span>
+            <span class="sbadge">Contract Labour Act</span>
+            <span class="sbadge">Minimum Wages Act</span>
+            <span class="sbadge">Shops &amp; Estab. Act</span>
+            <span class="sbadge">Statutory Bonus</span>
+            <span class="sbadge">Gratuity Act</span>
+            <span class="sbadge">Labour License</span>
+            <span class="sbadge">Annual Returns</span>
+          </div>
+        </div>
+        <div class="skill-group reveal" style="animation-delay:.3s">
+          <h4 class="sg-title"><i class="fas fa-chart-bar"></i> HR Functions</h4>
+          <div class="skill-badge-grid">
+            <span class="sbadge">Payroll Processing</span>
+            <span class="sbadge">HR MIS Reporting</span>
+            <span class="sbadge">HRIS Management</span>
+            <span class="sbadge">Recruitment</span>
+            <span class="sbadge">Onboarding</span>
+            <span class="sbadge">Exit Management</span>
+            <span class="sbadge">Attrition Analysis</span>
+            <span class="sbadge">Employee Engagement</span>
+            <span class="sbadge">Vendor Management</span>
+            <span class="sbadge">Insurance Claims</span>
+            <span class="sbadge">Biometric Systems</span>
+            <span class="sbadge">Industrial Relations</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ CONTACT ══════════════ -->
+  <section id="contact" class="section contact">
+    <div class="container">
+      <div class="section-hdr reveal">
+        <span class="section-tag">Let's Connect</span>
+        <h2 class="section-title">Get In <span class="gold">Touch</span></h2>
+        <div class="title-line"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <h3>Open to <span class="gold">Opportunities</span></h3>
+          <p>Available for HR Manager, Payroll Manager, Compliance Manager, and Senior HR roles across Mumbai
+            and PAN India.</p>
+          <div class="ci-items">
+            <a href="mailto:prashantrk@hotmail.com" class="ci-item">
+              <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+              <div><strong>Email</strong><span>prashantrk@hotmail.com</span></div>
+            </a>
+            <a href="mailto:kambleprashant97@gmail.com" class="ci-item">
+              <div class="ci-icon"><i class="fas fa-envelope"></i></div>
+              <div><strong>Alternate Email</strong><span>kambleprashant97@gmail.com</span></div>
+            </a>
+            <a href="tel:+918450964422" class="ci-item">
+              <div class="ci-icon"><i class="fas fa-phone"></i></div>
+              <div><strong>Phone</strong><span>+91 8450964422</span></div>
+            </a>
+            <a href="tel:+919145172917" class="ci-item">
+              <div class="ci-icon"><i class="fas fa-phone"></i></div>
+              <div><strong>Alternate</strong><span>+91 9145172917</span></div>
+            </a>
+            <div class="ci-item">
+              <div class="ci-icon"><i class="fas fa-map-marker-alt"></i></div>
+              <div><strong>Location</strong><span>Vikhroli (East), Mumbai – 400 083</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal-right">
+          <form class="contact-form" id="contactForm">
+            <div class="fg">
+              <label>Your Name</label>
+              <input type="text" id="name" placeholder="Enter your name" required>
+            </div>
+            <div class="fg">
+              <label>Email Address</label>
+              <input type="email" id="email" placeholder="Enter your email" required>
+            </div>
+            <div class="fg">
+              <label>Subject</label>
+              <input type="text" id="subject" placeholder="Job opportunity / Collaboration">
+            </div>
+            <div class="fg">
+              <label>Message</label>
+              <textarea rows="5" id="message" placeholder="Tell me about the role or how I can help..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary form-submit"><i class="fas fa-paper-plane"></i> Send
+              Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════ FOOTER ══════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-initials sm">PRK</span>
+        <span>Prashant R. Kamble</span>
+      </div>
+      <p class="footer-sub">HR &amp; Payroll Manager · 15+ Years of Excellence</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#expertise">Expertise</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <p class="footer-copy">&copy; <span id="yr"></span> Prashant R. Kamble. All rights reserved. <br><span
+          class="footer-credit">Designed with <i class="fas fa-star" style="color:#C9A84C"></i>
+          precision</span></p>
+    </div>
+  </footer>
+
+  <button class="btt" id="btt" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+  <script>
+    const canvas = document.getElementById('starfield');
+    const ctx = canvas.getContext('2d');
+    let stars = [];
+    function resize() { canvas.width = window.innerWidth; canvas.height = window.innerHeight; }
+    resize();
+    window.addEventListener('resize', () => { resize(); initStars(); });
+    function initStars() {
+      stars = [];
+      const n = Math.floor((canvas.width * canvas.height) / 4000);
+      for (let i = 0; i < n; i++) {
+        stars.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          r: Math.random() * 1.6 + 0.2,
+          a: Math.random(),
+          da: (Math.random() - 0.5) * 0.008,
+          speed: Math.random() * 0.15 + 0.05,
+          color: Math.random() < 0.5 ? 'rgba(176,196,222,' : 'rgba(201,168,76,'
+        });
+      }
+    }
+    initStars();
+    function drawStars() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+      stars.forEach(s => {
+        s.a += s.da;
+        if (s.a <= 0 || s.a >= 1) s.da *= -1;
+        s.y += s.speed;
+        if (s.y > canvas.height) s.y = 0;
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+        ctx.fillStyle = s.color + Math.max(0, Math.min(1, s.a)) + ')';
+        ctx.fill();
+      });
+      requestAnimationFrame(drawStars);
+    }
+    drawStars();
+
+    const typingText = ['Payroll Manager', 'Compliance Expert', 'HR Operations Lead'];
+    let ti = 0, ci = 0, del = false //str = '';
+    // const tel = document.getElementById('typing');
+    // function typeLoop() {
+    //   const target = typingText[ti];
+    //   if (!del) { str = target.slice(0, ++ci); if (ci === target.length) { del = true; setTimeout(typeLoop, 1800); return; } }
+    //   else { str = target.slice(0, --ci); if (ci === 0) { del = false; ti = (ti + 1) % typingText.length; } }
+    //   tel.textContent = str;
+    //   setTimeout(typeLoop, del ? 60 : 90);
+    // }
+    // typeLoop();
+    const tel = document.getElementById('typing');
+
+    function typeLoop() {
+      const target = typingText[ti];
+
+      if (!del) {
+        tel.textContent = target.substring(0, ci + 1);
+        ci++;
+
+        if (ci === target.length) {
+          del = true;
+          setTimeout(typeLoop, 1800);
+          return;
         }
-        initStars();
-        function drawStars() {
-            ctx.clearRect(0, 0, canvas.width, canvas.height);
-            stars.forEach(s => {
-                s.a += s.da;
-                if (s.a <= 0 || s.a >= 1) s.da *= -1;
-                s.y += s.speed;
-                if (s.y > canvas.height) s.y = 0;
-                ctx.beginPath();
-                ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
-                ctx.fillStyle = s.color + Math.max(0, Math.min(1, s.a)) + ')';
-                ctx.fill();
-            });
-            requestAnimationFrame(drawStars);
+      } else {
+        tel.textContent = target.substring(0, ci - 1);
+        ci--;
+
+        if (ci === 0) {
+          del = false;
+          ti = (ti + 1) % typingText.length;
         }
-        drawStars();
+      }
 
-        const typingText = ['Payroll Manager', 'Compliance Expert', 'HR Operations Lead', '15+ Years of Excellence'];
-        let ti = 0, ci = 0, del = false, str = '';
-        const tel = document.getElementById('typing');
-        function typeLoop() {
-            const target = typingText[ti];
-            if (!del) { str = target.slice(0, ++ci); if (ci === target.length) { del = true; setTimeout(typeLoop, 1800); return; } }
-            else { str = target.slice(0, --ci); if (ci === 0) { del = false; ti = (ti + 1) % typingText.length; } }
-            tel.textContent = str;
-            setTimeout(typeLoop, del ? 60 : 90);
+      setTimeout(typeLoop, del ? 60 : 90);
+    }
+
+    typeLoop();
+
+    const scrollFill = document.getElementById('scrollFill');
+    const btt = document.getElementById('btt');
+    window.addEventListener('scroll', () => {
+      const pct = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+      scrollFill.style.width = pct + '%';
+      btt.classList.toggle('visible', window.scrollY > 400);
+      const hdr = document.getElementById('header');
+      hdr.classList.toggle('scrolled', window.scrollY > 60);
+      const navLinks = document.querySelectorAll('.nav-link');
+      const sections = document.querySelectorAll('section[id]');
+      let cur = '';
+      sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) cur = s.id; });
+      navLinks.forEach(l => { l.classList.toggle('active', l.getAttribute('href') === '#' + cur); });
+    });
+    btt.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    menuBtn.addEventListener('click', () => {
+      menuBtn.classList.toggle('open');
+      mobileNav.classList.toggle('open');
+    });
+    document.querySelectorAll('.mob-link').forEach(l => {
+      l.addEventListener('click', () => { menuBtn.classList.remove('open'); mobileNav.classList.remove('open'); });
+    });
+
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+          if (e.target.classList.contains('sbar-fill')) {
+            e.target.style.width = e.target.dataset.w + '%';
+          }
         }
-        typeLoop();
+      });
+    }, { threshold: 0.15 });
+    document.querySelectorAll('.reveal,.reveal-right,.exp-card,.tl-item,.skill-group').forEach(el => io.observe(el));
+    document.querySelectorAll('.sbar-fill').forEach(el => io.observe(el));
 
-        const scrollFill = document.getElementById('scrollFill');
-        const btt = document.getElementById('btt');
-        window.addEventListener('scroll', () => {
-            const pct = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
-            scrollFill.style.width = pct + '%';
-            btt.classList.toggle('visible', window.scrollY > 400);
-            const hdr = document.getElementById('header');
-            hdr.classList.toggle('scrolled', window.scrollY > 60);
-            const navLinks = document.querySelectorAll('.nav-link');
-            const sections = document.querySelectorAll('section[id]');
-            let cur = '';
-            sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) cur = s.id; });
-            navLinks.forEach(l => { l.classList.toggle('active', l.getAttribute('href') === '#' + cur); });
-        });
-        btt.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', e => {
+        e.preventDefault();
+        const t = document.querySelector(a.getAttribute('href'));
+        if (t) t.scrollIntoView({ behavior: 'smooth' });
+      });
+    });
 
-        const menuBtn = document.getElementById('menuBtn');
-        const mobileNav = document.getElementById('mobileNav');
-        menuBtn.addEventListener('click', () => {
-            menuBtn.classList.toggle('open');
-            mobileNav.classList.toggle('open');
-        });
-        document.querySelectorAll('.mob-link').forEach(l => {
-            l.addEventListener('click', () => { menuBtn.classList.remove('open'); mobileNav.classList.remove('open'); });
-        });
+    const scriptURL = 'https://script.google.com/macros/s/AKfycbyEFmKpO_ndd_QflX4WeqRJ1_FWNa4s7_H8xCJ4t2_4GbjWZBVoO0gpovSeHo5WFlG7/exec';
 
-        const io = new IntersectionObserver((entries) => {
-            entries.forEach(e => {
-                if (e.isIntersecting) {
-                    e.target.classList.add('visible');
-                    if (e.target.classList.contains('sbar-fill')) {
-                        e.target.style.width = e.target.dataset.w + '%';
-                    }
-                }
-            });
-        }, { threshold: 0.15 });
-        document.querySelectorAll('.reveal,.reveal-right,.exp-card,.tl-item,.skill-group').forEach(el => io.observe(el));
-        document.querySelectorAll('.sbar-fill').forEach(el => io.observe(el));
+    document.getElementById('contactForm')
+      .addEventListener('submit', async function (e) {
 
-        document.querySelectorAll('a[href^="#"]').forEach(a => {
-            a.addEventListener('click', e => {
-                e.preventDefault();
-                const t = document.querySelector(a.getAttribute('href'));
-                if (t) t.scrollIntoView({ behavior: 'smooth' });
-            });
-        });
+        e.preventDefault();
 
-        document.getElementById('contactForm').addEventListener('submit', e => {
-            e.preventDefault();
-            const btn = e.target.querySelector('.form-submit');
-            btn.innerHTML = '<i class="fas fa-check"></i> Sent!';
-            btn.style.background = '#2a7a5c';
-            setTimeout(() => { btn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message'; btn.style.background = ''; e.target.reset(); }, 3000);
-        });
+        const btn = document.querySelector('.form-submit');
 
-        document.getElementById('yr').textContent = new Date().getFullYear();
-    </script>
+        btn.innerHTML = 'Sending...';
+
+        const formData = {
+
+          name: document.getElementById('name').value,
+
+          email: document.getElementById('email').value,
+
+          subject: document.getElementById('subject').value,
+
+          message: document.getElementById('message').value
+        };
+
+        try {
+
+          const response = await fetch(scriptURL, {
+
+            method: 'POST',
+
+            body: JSON.stringify(formData)
+
+          });
+
+          const result = await response.json();
+
+          if (result.status === 'success') {
+
+            btn.innerHTML = 'Message Sent ✔';
+
+            document.getElementById('contactForm').reset();
+
+          }
+
+        } catch (error) {
+
+          btn.innerHTML = 'Error';
+
+        }
+
+        setTimeout(() => {
+
+          btn.innerHTML = 'Send Message';
+
+        }, 3000);
+
+      });
+
+
+
+    // document.getElementById('contactForm').addEventListener('submit', e => {
+    //   e.preventDefault();
+    //   const btn = e.target.querySelector('.form-submit');
+    //   btn.innerHTML = '<i class="fas fa-check"></i> Sent!';
+    //   btn.style.background = '#2a7a5c';
+    //   setTimeout(() => { btn.innerHTML = '<i class="fas fa-paper-plane"></i> Send Message'; btn.style.background = ''; e.target.reset(); }, 3000);
+    // });
+
+    document.getElementById('yr').textContent = new Date().getFullYear();
+  </script>
 </body>
 
 </html>
